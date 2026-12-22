@@ -59,7 +59,7 @@ movie-catalog-app/
      ```
    * **Windows (PowerShell):**
      ```powershell
-     \$env:KP_API_KEY="ваш_api_ключ"
+     $env:KP_API_KEY="ваш_api_ключ"
      npm start
      ```
 
