@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КиноКаталог — Электронный каталог фильмов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="logo">КиноКаталог</h1>
+      <div class="controls">
+        <input type="search" id="searchInput" class="search-input" placeholder="Поиск фильма по названию...">
+        <select id="sortSelect" class="sort-select" aria-label="Сортировка">
+          <option value="default">По умолчанию</option>
+          <option value="rating">По рейтингу (высокий)</option>
+          <option value="year">По году (сначала новые)</option>
+        </select>
+        <button id="tabAll" class="tab-btn active">Все фильмы</button>
+        <button id="tabFav" class="tab-btn">Избранное (<span id="favCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="statusMessage" class="status-message"></div>
+    <section id="moviesGrid" class="movies-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="movieModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="closeModalBtn" class="modal-close" aria-label="Закрыть">&times;</button>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

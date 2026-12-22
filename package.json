@@ -1,0 +1,12 @@
+{
+  "name": "movie-catalog-app",
+  "version": "1.0.0",
+  "description": "Электронный каталог фильмов на Node.js, Express и нативном JavaScript",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
